@@ -1,5 +1,11 @@
-# TTN Ulm Wiki
+# Intro 
 
-## Dokumentation
+TODO
 
-[[Hier gehts zur Dokumentation|dokumentation]]
+# Nodes
+* Intro
+* Nodes
+
+# Gateways
+* Intro
+* Gateways
