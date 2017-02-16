@@ -2,4 +2,4 @@
 
 ## Dokumentation
 
-Hier gehts zur Doku
+[[Hier gehts zur Dokumentation|dokumentation]]
