@@ -30,3 +30,7 @@ Das erste `01` ist die Message number (einfach hochzählen), die `17` die Nummer
 ## Software
 
 Die iTalks sind nicht, wie man es von den Arduinos oder Raspberry Pis kennt, via USB flashbar oder via SSH konfigurierbar. Bisher wurden die iTalks nur über die Downlink Messages konfiguriert, was ausreichend war. Wer sich an die PINs auf der Platine traut, kann gerne im Verschwörhaus mal experimentieren (aber vorsichtig, die waren teuer :))
+
+## Todos
+
+ * Eigenes Foto der iTalks unter CC-0-Lizenz machen
