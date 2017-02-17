@@ -26,3 +26,7 @@ Beispiel, GPS einschalten, in HEX ohne 0x:
     01 17 01
 
 Das erste `01` ist die Message number (einfach hochzählen), die `17` die Nummer des Kommandos und die hintere `01` bedeutet "einschalten" (`00` wäre ausschalten).
+
+## Software
+
+Die iTalks sind nicht, wie man es von den Arduinos oder Raspberry Pis kennt, via USB flashbar oder via SSH konfigurierbar. Bisher wurden die iTalks nur über die Downlink Messages konfiguriert, was ausreichend war. Wer sich an die PINs auf der Platine traut, kann gerne im Verschwörhaus mal experimentieren (aber vorsichtig, die waren teuer :))
