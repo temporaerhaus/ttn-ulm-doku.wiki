@@ -15,8 +15,9 @@ Uns sind aktuell keine Bezugsquellen bekannt, ausser [direkt beim Hersteller](ht
 https://www.mcs-nl.com/producten/italks-mcs-1608-full-lora-sensor/
 
 
-## Dowlink Messages
+## Downlink Messages
 
 Die Node wird komplett von aussen über Downlink Messages konfiguriert. Dazu schickt man am einfachsten via TTN Console die entsprechenden Bytes zum Device.
+
 
 
