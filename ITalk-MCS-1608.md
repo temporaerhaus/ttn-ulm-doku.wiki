@@ -19,5 +19,10 @@ https://www.mcs-nl.com/producten/italks-mcs-1608-full-lora-sensor/
 
 Die Node wird komplett von aussen über Downlink Messages konfiguriert. Dazu schickt man am einfachsten via TTN Console die entsprechenden Bytes zum Device.
 
+In der Doku ([siehe hier](https://github.com/verschwoerhaus/ttn-ulm-doku/blob/master/files/italks-mcs-1608/Technical%20Product%20Description%20General%20Sensor%20Version1.B.docx?raw=true) findet man ab Seite 10 die entsprechenden Bytes, die downlink zur Node gesendet werden müssen, um die Optionen zu setzen.
 
+Beispiel, GPS einschalten, in HEX ohne 0x:
 
+    01 17 01
+
+Das erste `01` ist die Message number (einfach hochzählen), die `17` die Nummer des Kommandos und die hintere `01` bedeutet "einschalten" (`00` wäre ausschalten).
