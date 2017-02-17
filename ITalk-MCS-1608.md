@@ -1,6 +1,6 @@
 # iTalk MCS 1608
 
-![](https://www.mcs-nl.com/media/uploads/2016/11/ITalks_MCS1608_F_56cc5b3c81cf3.png | width=300)
+![](https://www.mcs-nl.com/media/uploads/2016/11/ITalks_MCS1608_F_56cc5b3c81cf3.png)
 
 ## Die 5 iTalks von TTN Ulm
 
