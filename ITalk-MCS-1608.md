@@ -36,6 +36,27 @@ Wenn man GPS Daten bekommen und damit die Node tracken will, sind diese beiden K
 
 Die iTalks sind nicht, wie man es von den Arduinos oder Raspberry Pis kennt, via USB flashbar oder via SSH konfigurierbar. Bisher wurden die iTalks nur über die Downlink Messages konfiguriert, was ausreichend war. Wer sich an die PINs auf der Platine traut, kann gerne im Verschwörhaus mal experimentieren (aber vorsichtig, die waren teuer :))
 
+## Payload Function für TTN die Console
+
+    function Decoder(bytes, port) {
+      var lat, lng;
+      if (bytes[0] == 1) {
+        lat = ((bytes[6] << 16) + (bytes[7] << 8) + bytes[8]) / 100000;
+        lng = ((bytes[9] << 16) + (bytes[10] << 8) + bytes[11]) / 100000;  
+      } else {
+        lat = -1;
+        lng = -1;
+      }
+    
+      var decoded = {
+        lat: lat,
+        lng: lng
+      };
+   
+      return decoded;
+    }
+ 
+
 ## Todos
 
  * Eigenes Foto der iTalks unter CC-0-Lizenz machen
