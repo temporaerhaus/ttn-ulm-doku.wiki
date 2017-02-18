@@ -38,6 +38,8 @@ Die iTalks sind nicht, wie man es von den Arduinos oder Raspberry Pis kennt, via
 
 ## Payload Function für TTN die Console
 
+**TODO**: _Genauer auf die einzelnen Teile der Message Types eingehen. _
+
     function Decoder(bytes, port) {
       var lat, lng;
       if (bytes[0] == 1) {
