@@ -1,6 +1,6 @@
 # iTalk MCS 1608
 
-![](https://www.mcs-nl.com/media/uploads/2016/11/ITalks_MCS1608_F_56cc5b3c81cf3.png)
+![](https://raw.githubusercontent.com/verschwoerhaus/ttn-ulm-doku/master/images/italks-mcs-1608.jpg)
 
 ## Die 5 iTalks von TTN Ulm
 
@@ -59,6 +59,3 @@ Die iTalks sind nicht, wie man es von den Arduinos oder Raspberry Pis kennt, via
     }
  
 
-## Todos
-
- * Eigenes Foto der iTalks unter CC-0-Lizenz machen
