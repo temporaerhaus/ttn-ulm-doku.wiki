@@ -42,7 +42,7 @@ Die iTalks sind nicht, wie man es von den Arduinos oder Raspberry Pis kennt, via
 
     function Decoder(bytes, port) {
       var lat, lng;
-      if (bytes[0] == 1) {
+      if (bytes[0] === 0 || bytes[0] == 1) {
         lat = ((bytes[6] << 16) + (bytes[7] << 8) + bytes[8]) / 100000;
         lng = ((bytes[9] << 16) + (bytes[10] << 8) + bytes[11]) / 100000;  
       } else {
