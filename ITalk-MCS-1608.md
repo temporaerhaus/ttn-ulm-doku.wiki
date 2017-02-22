@@ -30,7 +30,8 @@ Das erste `01` ist die `command sequence`, die `17` die Nummer des Kommandos und
 Wenn man GPS Daten bekommen und damit die Node tracken will, sind diese beiden Kommandos zu senden:
 
     01 0e 01   //enable tracker
-    01 17 01   //enable gps while moving
+    01 0b 01   //enable motion detection 
+    01 17 01   //enable gps while moving  
 
 ## Software
 
