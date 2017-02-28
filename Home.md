@@ -12,13 +12,13 @@
 * Nodes
  * [[ITalk MCS 1608]]
  * Adafruit Feather M0
-  * Kurz Features beschreiben (was macht diese Nodes besonders)
-  * Wo bestellen (Shoplink), Zubehör?
-  * Library und Beispielcode
-  * Sensoren anschließen
-  * Flashen / Deploy
-  * Gehäuse? Wasserdicht?
-  * (und in jeder Sektion: Immer Erfahrungen dazu schreiben).
+    * Kurz Features beschreiben (was macht diese Nodes besonders)
+    * Wo bestellen (Shoplink), Zubehör?
+    * Library und Beispielcode
+    * Sensoren anschließen
+    * Flashen / Deploy
+    * Gehäuse? Wasserdicht?
+    * (und in jeder Sektion: Immer Erfahrungen dazu schreiben).
 
  * Adafruit Feather 32u4
  * The Things Uno
