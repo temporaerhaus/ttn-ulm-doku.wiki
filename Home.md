@@ -1,7 +1,7 @@
 # Intro Doku
 
-* Kurze Erklärung warum diese Doku und was das Ziel am Ende sein soll (Node oder Gateway haben).
-* Was kann man dann damit machen? -> Ein Beispiel bringen
+* Kurze Erklärung warum diese Doku und was das Ziel am Ende sein soll (-> Am Ende eine Node oder ein Gateway haben).
+* Was kann man dann damit machen? -> Ein spannendes Beispiel bringen (z.B. Feinstaub)
 
 # Nodes
 * Intro
@@ -13,12 +13,12 @@
  * [[ITalk MCS 1608]]
  * Adafruit Feather M0
   * Kurz Features beschreiben (was macht diese Nodes besonders)
-  * Wo bestellen, Zubehör
+  * Wo bestellen (Shoplink), Zubehör?
   * Library und Beispielcode
   * Sensoren anschließen
   * Flashen / Deploy
-  * 
-  * (und in jeder Sektion: Immer Erfahren dazu schreiben).
+  * Gehäuse? Wasserdicht?
+  * (und in jeder Sektion: Immer Erfahrungen dazu schreiben).
 
  * Adafruit Feather 32u4
  * The Things Uno
@@ -30,6 +30,7 @@
 * Intro
  * Was macht ein Gateway und für wen ist ein Gateway nötig
  * Entscheidungshilfe Gateways
+ * Rechtliches (-> easy: kein problem)
 
 * Gateways
  * Kerlink
@@ -47,6 +48,7 @@
  * Ganz kurz: Was ist eine App und Device
  * Wie kann man Daten abfragen (Web, MQTT, etc.)
  * Wie kann ich meine Daten persistent speichern
+ * Ulmer Handler
 
 
 # Limitierungen
