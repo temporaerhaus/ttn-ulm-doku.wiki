@@ -42,7 +42,7 @@ Wenn noch kein git installiert ist: `apt-get install git-core`. Für die folgend
 
 Es werden noch ein paar Libraries benötigt:
 
-   sudo apt-get install python-gps gcc-6 g++-6
+    sudo apt-get install python-gps gcc-6 g++-6
 
 ## 2. Demo anpassen
 
