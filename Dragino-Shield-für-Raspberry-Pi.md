@@ -85,4 +85,19 @@ Danach können beide Services aktiviert werden. Wenn alles geklappt hat, ein GPS
     sudo systemctl start geotagger.service
     sudo systemctl start gpslogger.service
 
-    
+
+### TTN Payload function
+
+Damit die Daten auf TTN-Seite besser lesbar sind, können diese mit folgender Payload Functio decodiert werden:
+
+    function Decoder(bytes, port) {
+
+      var lat = (bytes[0] + (bytes[1] << 8) + (bytes[2] << 16)) / 10000;
+      var lng = (bytes[3] + (bytes[4] << 8) + (bytes[5] << 16)) / 10000;
+
+      var decoded = {};
+      decoded.lat = lat;
+      decoded.lng = lng;
+
+      return decoded;
+    }    
