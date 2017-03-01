@@ -36,9 +36,9 @@ Wir haben dazu eine kleine Demo-Applikation zusammengestellt, der alle Komponent
 Am einfachsten, wenn man direkt auf dem Pi (via SSH) das Beispielrepository cloned:
 
     cd ~
-    git clone 
+    git clone git@github.com:verschwoerhaus/ttn-ulm-node-dragino.git geosender
 
-(Wenn noch kein git installiert ist: `apt-get install git-core`)
+Wenn noch kein git installiert ist: `apt-get install git-core`. Für die folgenden Beispiele wird davon ausgegangen, dass das Repository in den Ordner `/home/pi/geosender` gecloned wurde.
 
 
 ## 2. Demo anpassen
