@@ -1,10 +1,12 @@
-# Intro Doku
+# Einleitung zu dieser Dokumentation
 
 * Kurze Erklärung warum diese Doku und was das Ziel am Ende sein soll (-> Am Ende eine Node oder ein Gateway haben).
 * Was kann man dann damit machen? -> Ein spannendes Beispiel bringen (z.B. Feinstaub)
 * (https://edupad.uni-konstanz.de/vsh-ttn-sammlung)
 
+
 # Nodes
+
 * Intro
  * Kurze Erleuterung was Nodes sind was diese machen können
  * Entscheidungshilfe: Welche Node ist die richtige für mich
@@ -28,6 +30,7 @@
 
 
 # Gateways
+
 * Intro
  * Was macht ein Gateway und für wen ist ein Gateway nötig
  * Entscheidungshilfe Gateways
@@ -45,6 +48,7 @@
 
 
 # TTN
+
 * Intro
  * Ganz kurz: Was ist eine App und Device
  * Wie kann man Daten abfragen (Web, MQTT, etc.)
@@ -53,10 +57,12 @@
 
 
 # Limitierungen
+
 * Reichweiten, Payload Size, Bandbreite, Strombedarf, etc.
  * https://www.thethingsnetwork.org/wiki/LoRaWAN/Limitations
  * https://www.thethingsnetwork.org/forum/t/limitations-data-rate-packet-size-30-seconds-uplink-and-10-messages-downlink-per-day-fair-access-policy/1300 
 
 
-# FAQ
-* Alle Fragen, die immer mal wieder aufkommen, hier sammeln
+# Häufig gestellte Fragen (FAQ)
+
+… findest du auf dieser Unterseite: [Häufig gestellte Fragen (FAQ)](Häufig-gestellte-Fragen-(FAQ))
