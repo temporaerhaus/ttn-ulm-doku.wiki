@@ -54,7 +54,7 @@ Die beiden Dateien `geotagger.service` und `gpslogger.service` im Order `service
     
 Wir gehen davon aus, dass die Demo in `/home/pi/geosender` liegen. Wenn nicht entpsrechend anpassen.
 
-### TTN Credentials einfügen
+### TTN Credentials einfügen und compilen
 
 Nun müssen die Daten deiner TTN App und Device angepasst werden. Wir nehmen die Daten aus der TTN Console und fügen diese ein:
 
@@ -67,7 +67,19 @@ Dort passen wir im oberen Bereich die folgenden Variablen an, die einfach aus de
     DEVEUI[8]  = { <hier deine dev eui> }; // lsb
     APPKEY[16] = { <hier dein app key>  }; // msb
 
-Beim kopieren darauf achten, dass die richtige Byte Order (lsb, msb) ausgewählt ist.
+Beim Kopieren darauf achten, dass die richtige Byte Order (lsb, msb) ausgewählt ist.
 
+Danach einfach compilen mit
+   
+    make
+
+Danach sollte eine `geotagger` binary im selben Ordner liegen.
+
+### Services aktivieren
+
+Danach können beide Services aktiviert werden. Wenn alles geklappt hat, ein GPS Fix gefunden wurde und ein TTN Gateway in Reichweite ist, sollten die ersten Koordinaten in der TTN Console erscheinen.
+
+    sudo systemctl start geotagger.service
+    sudo systemctl start gpslogger.service
 
     
