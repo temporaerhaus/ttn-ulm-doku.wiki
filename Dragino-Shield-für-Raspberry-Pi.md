@@ -17,11 +17,11 @@
 
 # GPS aktivieren
 
-Die Anleitung im Dragino Wiki befolgen: http://wiki.dragino.com/index.php?title=Getting_GPS_to_work_on_Raspberry_Pi_3_Model_B
+Die Anleitung im Dragino Wiki befolgen: 
 
-...und danach hier zurück kommen.
+http://wiki.dragino.com/index.php?title=Getting_GPS_to_work_on_Raspberry_Pi_3_Model_B
 
-(TODO: Diese Anleitung hier selbst beschreiben).
+**TODO**: Diese Anleitung hier selbst beschreiben.
 
 # GPS Daten senden
 
@@ -35,13 +35,22 @@ Wir haben dazu eine kleine Demo-Applikation zusammengestellt, der alle Komponent
 
 Am einfachsten, wenn man direkt auf dem Pi (via SSH) das Beispielrepository cloned:
 
-    git clone
+    cd ~
+    git clone 
 
 (Wenn noch kein git installiert ist: `apt-get install git-core`)
 
 
 ## 2. Demo anpassen
 
+### Service Files kopieren
+
+Die beiden Dateien `geotagger.service` und `gpslogger.service` im Order `servicefiles` nach `/lib/systemd/system` kopieren und aktivieren:
+
+    cp servicefiles/geotagger.service /lib/systemd/system
+    cp servicefiles/gpslogger.service /lib/systemd/system
+
+Wir gehen davon aus, dass die Demo in `/home/pi/geosender` liegen. Wenn nicht entpsrechend anpassen.
 
 
     
