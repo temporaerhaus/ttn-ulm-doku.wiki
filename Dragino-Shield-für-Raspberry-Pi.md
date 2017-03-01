@@ -47,10 +47,27 @@ Am einfachsten, wenn man direkt auf dem Pi (via SSH) das Beispielrepository clon
 
 Die beiden Dateien `geotagger.service` und `gpslogger.service` im Order `servicefiles` nach `/lib/systemd/system` kopieren und aktivieren:
 
-    cp servicefiles/geotagger.service /lib/systemd/system
-    cp servicefiles/gpslogger.service /lib/systemd/system
-
+    cp servicefiles/geotagger.service /lib/systemd/system/
+    cp servicefiles/gpslogger.service /lib/systemd/system/
+    sudo systemctl enable geotagger.service
+    sudo systemctl enable gpslogger.service
+    
 Wir gehen davon aus, dass die Demo in `/home/pi/geosender` liegen. Wenn nicht entpsrechend anpassen.
+
+### TTN Credentials einfügen
+
+Nun müssen die Daten deiner TTN App und Device angepasst werden. Wir nehmen die Daten aus der TTN Console und fügen diese ein:
+
+    cd geosender/ttnsender/main
+    nano geotagger.cpp            #(oder ein anderer texteditor deiner wahl)
+
+Dort passen wir im oberen Bereich die folgenden Variablen an, die einfach aus der TTN Console kopiert werden. Darauf achten, dass das OTTA als Activation Mode ausgewählt ist:
+
+    APPEUI[8]  = { <hier deine app eui> }; // lsb 
+    DEVEUI[8]  = { <hier deine dev eui> }; // lsb
+    APPKEY[16] = { <hier dein app key>  }; // msb
+
+Beim kopieren darauf achten, dass die richtige Byte Order (lsb, msb) ausgewählt ist.
 
 
     
