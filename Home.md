@@ -23,7 +23,7 @@
 
  * Adafruit Feather 32u4
  * The Things Uno
- * Raspberry Pi Dragino Shield
+ * [[Dragino Shield für Raspberry Pi]]
  * pycom LoPy
 
 
