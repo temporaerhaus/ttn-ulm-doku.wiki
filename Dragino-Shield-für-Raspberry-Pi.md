@@ -40,6 +40,9 @@ Am einfachsten, wenn man direkt auf dem Pi (via SSH) das Beispielrepository clon
 
 Wenn noch kein git installiert ist: `apt-get install git-core`. Für die folgenden Beispiele wird davon ausgegangen, dass das Repository in den Ordner `/home/pi/geosender` gecloned wurde.
 
+Es werden noch ein paar Libraries benötigt:
+
+   sudo apt-get install python-gps gcc-6 g++-6
 
 ## 2. Demo anpassen
 
