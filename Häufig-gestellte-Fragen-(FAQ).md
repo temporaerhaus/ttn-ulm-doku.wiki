@@ -1,6 +1,6 @@
 ## In bin verwirrt… wie waren nochmal die wichtigsten Begriffe?
- * _Node_ oder auch _Device_
- * _Gateway_ oder auch _Basisstation_
+ * _Node_ oder auch _Device_ TODO
+ * _Gateway_ oder auch _Basisstation_ TODO
 
 
 ## Was bedeuten eigentlich die ganzen Abkürzungen _TTN_, _LoRa_, _LoRaWAN_, _MQTT_ und Co.?
