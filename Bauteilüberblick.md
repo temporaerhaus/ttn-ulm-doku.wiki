@@ -1,61 +1,61 @@
 Kategorien:
- * Schwierigkeitsgrad: Einsteiger, Fortgeschritten, Profi.
- * Propgrammierung:
- * Features (Sensoren dabei?)
- * Stromverbrauch, Akkubetrieb direkt vorgesehen
- * Größe
- * Preis
- * Etc.
+* Schwierigkeitsgrad: Einsteiger, Fortgeschritten, Profi.
+* Propgrammierung:
+* Features (Sensoren dabei?)
+* Stromverbrauch, Akkubetrieb direkt vorgesehen
+* Größe
+* Preis
+* Etc.
 
 TODO Kategorien unten je Node wiederaufgreifen.
 
 # Nodes
 
 * The Things Uno
- * … TODO …
+  * … TODO …
 
 * Adafruit Feather M0
- * Kurz Features beschreiben (was macht diese Nodes besonders)
- * Wo bestellen (Shoplink), Zubehör?
- * Library und Beispielcode
- * Sensoren anschließen
- * Flashen / Deploy
- * Gehäuse? Wasserdicht?
- * (und in jeder Sektion: Immer Erfahrungen dazu schreiben).
- * … TODO …
+  * Kurz Features beschreiben (was macht diese Nodes besonders)
+  * Wo bestellen (Shoplink), Zubehör?
+  * Library und Beispielcode
+  * Sensoren anschließen
+  * Flashen / Deploy
+  * Gehäuse? Wasserdicht?
+  * (und in jeder Sektion: Immer Erfahrungen dazu schreiben).
+  * … TODO …
 
 * Adafruit Feather 32u4
- * … TODO …
+  * … TODO …
 
- * Dragino Lora Shield für Arduino
+* Dragino Lora Shield für Arduino
   * … TODO …
 
 * [[Dragino Shield für Raspberry Pi]]
- * … TODO …
+  * … TODO …
 
 * pycom LoPy
- * … TODO …
+  * … TODO …
 
 * [[ITalk MCS 1608]]
- * … TODO …
+  * … TODO …
 
 
 
 # Basisstationen
 
 * Kerlink
- * … TODO …
+  * … TODO …
 
 * Multitech
- * … TODO …
+  * … TODO …
 
 * The Things Gateway
- * … TODO …
+  * … TODO …
 
 * Eigenbau mit iC880a: https://github.com/ttn-zh/ic880a-gateway/wiki
- * … TODO …
+  * … TODO …
 
 * Raspi Dragino (Single Channel)
- * … TODO …
+  * … TODO …
 
 * …?
