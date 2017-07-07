@@ -58,4 +58,5 @@ TODO Kategorien unten je Node wiederaufgreifen.
 * Raspi Dragino (Single Channel)
   * … TODO …
 
-* …?
+* [[Lorrier LR2 Gateway]] (iC880a basiert)
+* mehr …?
