@@ -1,6 +1,6 @@
 ## In bin verwirrt… wie waren nochmal die wichtigsten Begriffe?
- * _Node_ oder auch _Device_ **_TODO_**
- * _Gateway_ oder auch _Basisstation_ **_TODO_**
+ * _Node_ oder auch _Device_: Das sind die Geräte im Feld. In der Regel klein, mit Akku oder Batterie betrieben, oft mobil. Sie können _hauptsächlich senden_, dass sie auch Daten empfangen ist (momentan) eher der Ausnahmefall.
+ * _Gateway_ oder auch _Basisstation_: Empfängt die LoRa-Funk-Datentelegramme der Nodes und transportiert sie via Internet zu den TTN-Servern, von wo sie dann z.B. in deine App finden. Die Gateways sind quasi die Brücke zwischen dem (ans Internet angebundene) Backend und den (per LoRa-Funk kommunizierenden) Nodes. Gateways _empfangen hauptsächlich_ LoRa-Nachrichten; dass sie auch Daten _senden_ ist eher der Ausnahmefall.
 
 
 ## Was bedeuten eigentlich die ganzen Abkürzungen _TTN_, _LoRa_, _LoRaWAN_, _MQTT_ und Co.?
