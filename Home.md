@@ -1,15 +1,22 @@
-STATUS: Entwurf; Aufbau steht größtenteils, es fehlen noch viele konkrete und hilfreiche Details bei den [Bauteilen](Bauteilüberblick).
+Hier findet ihr einen Teil der Dokumentation der Ulmer The Things Network Community (TTN Ulm).
 
+Andere Seiten und Kanäle:
+* Community-Seite bei TTN: https://www.thethingsnetwork.org/community/ulm/
+* Website der Community: https://lora.ulm-digital.com/
+* Doku bei TTN selbst: https://www.thethingsnetwork.org/docs/
+* TTN Forum (überwiegend Englisch): https://www.thethingsnetwork.org/forum/
+* TTN Chat (Slack, Englisch): http://slack.thethingsnetwork.org/
 
-TODO:
-* Im Text mit TODO markierte Stellen vervollständigen.
-* * Verlinken, verlinken, verlinken.
-* …
-* ?
+> STATUS dieser Seite:
+> Entwurf; Aufbau steht größtenteils, es fehlen noch viele konkrete und hilfreiche Details bei den [Bauteilen](Bauteilüberblick).
 
+> TODO:
+> * Im Text mit TODO markierte Stellen vervollständigen.
+> * * Verlinken, verlinken, verlinken.
+> * …
+> * ?
 
----
-
+# Einstieg
 
 **Du willst** wenn du deine Blumen das nächste mal gegossen werden müssen automatisch eine WhatsApp-Nachricht bekommen?
 Du weißt manchmal nicht mehr wo du dein Fahrrad zuletzt abgestellt hattest und hättest gerne die GPS-Koordinaten?
@@ -61,7 +68,7 @@ Es gibt Modelle für Anfänger und welche für Profibastler, es gibt Modelle mit
 Als **Überblick und Entscheidungshilfe** haben wir auf der [Unterseite Bauteilüberblick](Bauteilüberblick) die wichtigsten Informationen zu den Bauteilen zusammengeschrieben, die wir selbst schon probiert haben oder verlinken Informationen von anderen.
 
 
-## *Basisstationen*, auch *Gateways*
+## Empfänger, auch *Basisstationen* oder *Gateways*
 
 * Intro:
  * Was macht ein Gateway und für wen ist ein Gateway nötig
