@@ -30,24 +30,51 @@ _Die MAC-Adressen der Gateways entsprechen den letzten zwölf hexadezimalen Stel
 
 Zustand der The Things Network-Infrastruktur: https://status.thethings.network/
 
+Schnelle Statusabfrage via, die `Gateway ID` muss eingefügt werden:
 
-
-***
-> **Die folgenden Methoden sind leider veraltet/aktuell nicht verfügbar:**
-***
-
-Schnelle Statusabfrage via
-
-    curl --silent https://staging.thethingsnetwork.org/gatewaystatus/ | grep -i <ID>
+    curl --silent http://noc.thethingsnetwork.org:8085/api/v2/gateways/<Gateway ID>
 
 Beispiel:
 
-    curl --silent https://staging.thethingsnetwork.org/gatewaystatus/ | grep -i 0000024B080E1013
+    curl --silent http://noc.thethingsnetwork.org:8085/api/v2/gateways/eui-0000024b080e1013
 
-Beispielantworten:
+Man bekommt einen JSON-formatierten Datensatz zurück, aus dem man die Informationen zum Gateway rauslesen kann. Mit dem Linux-Kommandozeilen-Tool `jq` kann man den Datensatz etwas besser lesbar darstellen lassen:
 
-    0000024B080E0FA1 offline  offline   2 days ago
-    ...
-    0000024B080E0FFB active   active    now
+    curl --silent http://noc.thethingsnetwork.org:8085/api/v2/gateways/eui-0000024b080e1013 | jq
 
-Im ersten Fall war der Gateway schon einmal online, ging dann aber wieder offline. Im zweiten Fall  ist der Gateway aktiv. Wenn der Grep gar nichts findet, war er nie aktiv.
+
+### Beispielantworten:
+
+```
+{
+  "timestamp": "2019-03-08T14:59:19.362291276Z",
+  "uplink": "3089748",
+  "downlink": "100414",
+  "location": {
+    "latitude": 48.40402,
+    "longitude": 9.98518,
+    "altitude": 501
+  },
+  "frequency_plan": "EU_863_870",
+  "platform": "Kerlink IoT Station",
+  "gps": {
+    "latitude": 48.40402,
+    "longitude": 9.98518,
+    "altitude": 501
+  },
+  "time": "1552057159362291276",
+  "rx_ok": 3089748,
+  "tx_in": 100414
+}
+```
+
+Übliche Antwort eines funktionierenden Gateways.
+
+```
+{
+  "error": "status not found",
+  "code": 5
+}
+```
+
+Das Gatway wurde evtl. schon in der TTN-Console eingerichtet, war aber noch nie online (= hat sich beim TTN gemeldet).
