@@ -2,7 +2,7 @@
   
 Eine händisch gepflegte Liste von Gateways, in und um die TTN Ulm Community.
 
-Status der Gateways: [FIXME](FIXME)
+[Traffic der Gateways](https://slack-redir.net/link?url=https%3A%2F%2Fttndata.cortex-media.de%2Fgrafana%2Fd%2FK1B7WF9ik%2Fttn-ulm-gateways%3ForgId%3D1) (Login: `ttn` / `ttnttn`)
 
 
 
