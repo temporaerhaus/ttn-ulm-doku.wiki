@@ -28,7 +28,7 @@ _Die MAC-Adressen der Gateways entsprechen den letzten zwölf hexadezimalen Stel
 
 ## Fehlersuche
 
-Zustand des The Things Network-Netzwerkes allgemein: https://status.thethings.network/
+Zustand der The Things Network-Infrastruktur: https://status.thethings.network/
 
 
 
