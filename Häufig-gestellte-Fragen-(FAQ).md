@@ -11,6 +11,11 @@
 * _MQTT_ = Message Queue Telemetry Transport, ein Netzwerkprotokoll speziell für Datenaustausch in diesem „Internet der Dinge“; mehr im [Wikipedia-Artikel](https://de.wikipedia.org/wiki/MQTT), außerdem gibt es von heise einen guten [Einstiegsartikel](https://www.heise.de/developer/artikel/MQTT-Protokoll-fuer-das-Internet-der-Dinge-2168152.html)
 
 
+## Welche Regeln gibt es für's funknen in LoRaWAN (Regulierung, duty cycle, ...)?
+
+Das kannst du auf Englisch [hier](https://www.thethingsnetwork.org/forum/t/limitations-data-rate-packet-size-30-seconds-uplink-and-10-messages-downlink-per-day-fair-access-policy/1300) und [hier](https://www.thethingsnetwork.org/wiki/LoRaWAN/Limitations) nachlesen. Auf deutsch haben wir's leider noch nicht aufgeschrieben, aber komm' gerne an einem unserer Mittwochstermine im Verschwörhaus vorbei, um mehr zu erfahren.
+
+
 ## Wie funktioniert das ganze eigentlich „funktechnisch“, also auf dem PHY layer?
 
 Der sogenannte “PHY layer” heißt LoRa™ und ist proprietär (siehe oben). Damit sollte man sich bei Interesse naütlrich nicht zufriedengeben und die Funkspezifikation wurde auch schon untersucht; es gibt dazu z.B. einen sehr guten englischen Vortrag [Decoding the LoRa PHY – Dissecting a Modern Wireless Network for the Internet of Things](https://media.ccc.de/v/33c3-7945-decoding_the_lora_phy).
