@@ -14,7 +14,7 @@ Eine händisch gepflegte Liste von Gateways, in und um die TTN Ulm Community.
     GW2 UNO GmbH - Hafenbad 1               0000024b0b030205
     GW3 SWP - Frauenstrasse                 0000024b0b03020e
     GW4 system zwo - Kuhberg                0000024b0b0301ea
-    GW5 Studierendenwerk - Eselsberg        0000024b0b030220       kommt bald auf's Dach
+    GW5 Studierendenwerk - Eselsberg/HMS    0000024b0b030220
     GW6 Verschwörhaus 1 - Weinhof           0000024b0b0301e0       Kerlink
     GW7 Verschwörhaus 2 - Weinhof           00800000a00003c7       Multitech
 
